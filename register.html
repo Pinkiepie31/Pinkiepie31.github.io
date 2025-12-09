@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Register</title>
+  <style>
+    body {
+      background: linear-gradient(135deg, #ffe6f2, #e6f3ff);
+      font-family: Arial, sans-serif;
+      height: 100vh;
+      margin: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .box {
+      width: 320px;
+      background: white;
+      padding: 25px;
+      border-radius: 20px;
+      text-align: center;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    }
+
+    h1 { color: #ff6fae; }
+
+    input {
+      width: 90%;
+      padding: 10px;
+      margin: 8px 0;
+      border-radius: 10px;
+      border: 1px solid #ddd;
+    }
+
+    button {
+      width: 100%;
+      padding: 12px;
+      margin-top: 12px;
+      background: linear-gradient(135deg, #ff6fae, #ff9ecf);
+      color: white;
+      border: none;
+      border-radius: 12px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+    a {
+      display: block;
+      margin-top: 15px;
+      color: #ff6fae;
+      text-decoration: none;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="box">
+    <h1>Create Account 💕</h1>
+
+    <input type="text" id="newUser" placeholder="New Username">
+    <input type="password" id="newPass" placeholder="New Password">
+
+    <button onclick="register()">Register ✨</button>
+
+    <a href="cute.html">Back to Login</a >
+
+    <p id="msg"></p >
+  </div>
+
+  <script>
+    function register() {
+      document.getElementById("msg").innerText =
+        "Registration successful! Please login 🌸";
+    }
+  </script>
+
+</body>
+</html>

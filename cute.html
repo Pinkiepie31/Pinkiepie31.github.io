@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Cute Login</title>
+
+  <style>
+    body {
+      background: linear-gradient(135deg, #ffd6e8, #e0f2ff);
+      font-family: "Segoe UI", Arial, sans-serif;
+      height: 100vh;
+      margin: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .box {
+      width: 320px;
+      background: white;
+      padding: 25px;
+      border-radius: 20px;
+      text-align: center;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+      animation: float 3s ease-in-out infinite;
+    }
+
+    @keyframes float {
+      0% { transform: translateY(0px); }
+      50% { transform: translateY(-5px); }
+      100% { transform: translateY(0px); }
+    }
+
+    h1 {
+      color: #ff6fae;
+      margin-bottom: 10px;
+    }
+
+    .subtitle {
+      font-size: 14px;
+      color: #888;
+      margin-bottom: 20px;
+    }
+
+    input {
+      width: 90%;
+      padding: 10px;
+      margin: 8px 0;
+      border-radius: 10px;
+      border: 1px solid #ddd;
+      outline: none;
+      transition: 0.3s;
+    }
+
+    input:focus {
+      border-color: #ff6fae;
+      box-shadow: 0 0 8px rgba(255,111,174,0.5);
+    }
+
+    button {
+      width: 100%;
+      padding: 12px;
+      margin-top: 12px;
+      background: linear-gradient(135deg, #ff6fae, #ff9ecf);
+      color: white;
+      border: none;
+      border-radius: 12px;
+      cursor: pointer;
+      font-size: 16px;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      transform: scale(1.05);
+      box-shadow: 0 8px 20px rgba(255,111,174,0.4);
+    }
+
+    #result {
+      margin-top: 15px;
+      font-size: 14px;
+      color: #ff6fae;
+    }
+
+    .emoji {
+      font-size: 30px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="box">
+    <div class="emoji">🌸</div>
+    <h1>Welcome Back</h1>
+    <div class="subtitle">Cute Login System</div>
+
+    <input type="text" id="username" placeholder="Username 💕">
+    <input type="password" id="password" placeholder="Password 🔒">
+
+    <button onclick="login()">Login ✨</button>
+
+<div style="margin-top:15px;">
+  <a href="register.html" style="color:#ff6fae; text-decoration:none;">
+    No account? Register here 💕
+  </a >
+</div>
+
+    <p id="result"></p >
+  </div>
+
+  <script>
+  function login() {
+    var username = document.getElementById("username").value;
+    var password = document.getElementById("password").value;
+
+    if (username === "" || password === "") {
+      document.getElementById("result").innerText =
+        "Please enter username & password 🌸";
+      return;
+    }
+
+    // 模拟登录成功，直接跳转
+    window.location.href = "dashboard.html";
+  }
+</script>
+
+</body>
+</html>
